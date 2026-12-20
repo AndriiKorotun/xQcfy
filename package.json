@@ -1,0 +1,13 @@
+{
+  "name": "xqcfy",
+  "version": "0.1.0",
+  "description": "Your coding agents review you as a boss. Plus a skill that turns shouting into shipped work.",
+  "type": "module",
+  "bin": { "xqcfy": "bin/xqcfy.js" },
+  "exports": "./src/index.js",
+  "files": ["bin", "src", "skills", ".claude-plugin"],
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=18" },
+  "keywords": ["claude-code", "agent-skills", "vibe-coding", "prompting", "xqc"],
+  "license": "MIT"
+}

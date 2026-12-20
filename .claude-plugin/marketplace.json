@@ -1,0 +1,8 @@
+{
+  "name": "xqcfy",
+  "owner": { "name": "xQcfy contributors" },
+  "description": "The xQcfy skill",
+  "plugins": [
+    { "name": "xqcfy", "source": "./", "description": "Turns shouting at your coding agent into shipped work, with a shift report at the end." }
+  ]
+}

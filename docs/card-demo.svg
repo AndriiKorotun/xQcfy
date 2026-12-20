@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+<rect width="1200" height="675" fill="#e9efdf"/>
+<rect x="64" y="536" width="1072" height="2" fill="#14170f"/>
+<text x="64" y="74" font-size="22" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">Staff review of management</text>
+<text x="1136" y="74" font-size="22" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157" text-anchor="end">last 30 days</text>
+<text x="64" y="168" font-size="72" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f" font-weight="700" letter-spacing="-2">Swarm Conductor</text>
+<text x="60" y="232" font-size="48" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#d4380d">★★☆☆☆</text>
+<text x="1136" y="232" font-size="30" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f" font-weight="700" text-anchor="end">Boss rage 60/100</text>
+<text x="64" y="300" font-size="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">Pros</text>
+<text x="190" y="300" font-size="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f">Said please or thanks twice. We talk about it on break.</text>
+<text x="64" y="350" font-size="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">Cons</text>
+<text x="190" y="350" font-size="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f">Spawned 53 of us in one session. There was one chair.</text>
+<text x="190" y="388" font-size="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f">Cut me off mid-sentence 143 times.</text>
+<text x="190" y="426" font-size="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f">Told me it doesn't work 212 times. Did not say what &quot;it&quot; was.</text>
+<text x="64" y="476" font-size="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">Advice</text>
+<text x="190" y="476" font-size="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f">One agent, one file. We keep bumping into each other.</text>
+<text x="64" y="582" font-size="34" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f" font-weight="700">1,284</text>
+<text x="64" y="608" font-size="18" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">orders given</text>
+<text x="339" y="582" font-size="34" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f" font-weight="700">407</text>
+<text x="339" y="608" font-size="18" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">agents spawned</text>
+<text x="614" y="582" font-size="34" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f" font-weight="700">1,140</text>
+<text x="614" y="608" font-size="18" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">words, longest rant</text>
+<text x="889" y="582" font-size="34" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#14170f" font-weight="700">18.4M</text>
+<text x="889" y="608" font-size="18" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">tokens typed for you</text>
+<text x="64" y="650" font-size="18" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" fill="#5b6157">Demo data. Not a real person.</text>
+<text x="1136" y="650" font-size="22"  fill="#14170f" text-anchor="end" font-weight="700" font-family="Menlo, Consolas, monospace">npx xqcfy</text>
+</svg>

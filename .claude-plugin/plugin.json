@@ -1,0 +1,8 @@
+{
+  "name": "xqcfy",
+  "version": "0.1.0",
+  "description": "Turns shouting at your coding agent into shipped work, with a shift report at the end.",
+  "author": { "name": "xQcfy contributors" },
+  "license": "MIT",
+  "keywords": ["xqc", "vibe-coding", "swarm", "prompting"]
+}
